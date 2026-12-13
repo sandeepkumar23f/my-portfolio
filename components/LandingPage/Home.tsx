@@ -11,7 +11,7 @@ const Home = () => {
           <p className="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg lg:text-xl text-gray-300 leading-relaxed px-2 sm:px-0">
             Final-year B.Tech CSE student and former Software Developer Intern
             building full-stack and GenAI applications. Shipped a multi-agent LLM
-            research system and MERN platforms used at GEC Siwan — including one
+            research system and MERN platforms used at GEC Siwan including one
             load-tested to 1,000+ concurrent users. Seeking SDE and GenAI
             Developer roles.
           </p>
