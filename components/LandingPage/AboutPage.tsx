@@ -8,7 +8,6 @@ const AboutPage = () => {
     <section className="bg-black min-h-screen flex items-center w-full px-4 sm:px-6 lg:px-8 py-16">
       <div className="max-w-7xl mx-auto w-full flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-16">
 
-        {/* About Text */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -21,18 +20,30 @@ const AboutPage = () => {
           </h2>
           <div className="space-y-5 text-white text-lg sm:text-xl leading-relaxed">
             <p>
-              I&apos;m a passionate <span className="font-semibold text-cyan-700">MERN Stack Developer</span> who loves building dynamic, scalable, and user-friendly web applications. With experience in <span className="font-semibold text-cyan-700">MongoDB, Express.js, React, and Node.js</span>, I enjoy creating both intuitive frontends and powerful backends.
+              I&apos;m a final-year{" "}
+              <span className="font-semibold text-cyan-700">
+                B.Tech CSE
+              </span>{" "}
+              student at GEC Siwan and a former Software Developer Intern. I
+              build full-stack and GenAI applications — from multi-agent LLM
+              pipelines to production MERN platforms used on campus.
             </p>
             <p>
-              From designing RESTful APIs to crafting seamless UIs, I thrive on solving complex challenges and delivering high-performance solutions. I follow best practices to write clean, maintainable code and ensure scalability.
+              At Unbottled Wellness I shipped React Native (Expo) screens for a
+              production counseling app, fixed 30+ bugs, and improved critical
+              UX flows. Independently, I&apos;ve shipped ResearchDesk, CompetiX,
+              HireReach, and other systems spanning LangChain, SSE streaming,
+              JWT auth, and load-tested APIs.
             </p>
             <p>
-              Beyond coding, I enjoy exploring new tools, contributing to open-source, and sharing knowledge with the developer community. My focus is to keep growing, innovating, and making an impact through technology.
+              Ranked 2nd in the CS branch at GEC Siwan, with 1000+ DSA problems
+              solved across LeetCode and GeeksforGeeks. I also coordinate campus
+              recruitment as Student Coordinator for the Training &amp; Placement
+              Cell.
             </p>
           </div>
         </motion.div>
 
-        {/* Mission Card */}
         <motion.div
           initial={{ opacity: 0, y: -30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -63,11 +74,10 @@ const AboutPage = () => {
               </h3>
             </div>
             <p className="text-white text-base sm:text-lg leading-relaxed">
-              To design and develop full-stack applications that not only solve
-              real-world problems but also deliver exceptional user experiences.
-              My mission is to keep innovating, building scalable solutions, and
-              contributing to meaningful projects while continuously growing as
-              a developer.
+              To design and ship full-stack and GenAI products that solve real
+              problems — clean APIs, reliable pipelines, and interfaces people
+              actually use. Keep learning, keep building, and contribute to
+              work that scales.
             </p>
           </div>
         </motion.div>

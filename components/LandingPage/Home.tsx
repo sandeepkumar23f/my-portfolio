@@ -9,7 +9,11 @@ const Home = () => {
         <div className="w-full lg:w-1/2 text-center lg:text-left order-2 lg:order-1">
           <TypewriterText />
           <p className="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg lg:text-xl text-gray-300 leading-relaxed px-2 sm:px-0">
-            Passionate about building modern, responsive UIs using React. I&apos;m a CSE student with a strong foundation in DSA, having solved 1000 DSA problems on LeetCode &amp; GFG and other plateforms.
+            Final-year B.Tech CSE student and former Software Developer Intern
+            building full-stack and GenAI applications. Shipped a multi-agent LLM
+            research system and MERN platforms used at GEC Siwan — including one
+            load-tested to 1,000+ concurrent users. Seeking SDE and GenAI
+            Developer roles.
           </p>
 
           <div className="mt-6 flex justify-center lg:justify-start gap-14 text-2xl">
@@ -22,7 +26,7 @@ const Home = () => {
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/sandeep-kumar-b9674829a/"
+              href="https://www.linkedin.com/in/sandeepcse12k"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-blue-500 transition-colors duration-200"
@@ -30,7 +34,7 @@ const Home = () => {
               <FaLinkedin />
             </a>
             <a
-              href="mailto:sandeep21000552@gmail.com"
+              href="mailto:sandeepk572y@gmail.com"
               className="hover:text-red-400 transition-colors duration-200"
             >
               <FaEnvelope />
@@ -48,7 +52,6 @@ const Home = () => {
 
         <div className="w-full lg:w-1/2 flex justify-center order-1 lg:order-2">
           <div className="relative">
-            {/* Replace <img> with Next.js Image component for performance */}
             <img
               src="img.jpg"
               alt="Sandeep Kumar"

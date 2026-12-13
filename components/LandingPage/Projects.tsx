@@ -4,69 +4,103 @@ import { HoverEffect } from "../ui/card-hover-effect";
 const Projects = () => {
   const projects = [
     {
+      title: "ResearchDesk",
+      description:
+        "A full-stack multi-agent research assistant with a 4-stage pipeline (Search, Reader, Writer, Critic). LangChain/LangGraph agents use Tavily and BeautifulSoup to gather sources, Groq models write a cited markdown report, and a critic scores the output. A Node.js/Express SSE API streams live progress to a React (Vite) UI, caches repeated topics, and is containerized with Docker.",
+      link: "https://researchdesk-qugn.onrender.com/",
+      github: "https://github.com/sandeepkumar23f/Multi-Agent-AI-Research-System",
+      tech: [
+        "React",
+        "Vite",
+        "Express",
+        "Python",
+        "LangChain",
+        "LangGraph",
+        "Groq",
+        "Tavily",
+        "SSE",
+        "Docker",
+      ],
+    },
+    {
+      title: "Concall Pulse",
+      description:
+        "An end-to-end Python pipeline that watches NSE/BSE corporate filings, detects earnings conference-call transcripts, downloads and cleans PDFs, and generates structured JSON plus Markdown summaries with Google Gemini. Persists results in SQLite and serves a FastAPI dashboard with REST and WebSocket live updates across an 8-company watchlist.",
+      github: "https://github.com/sandeepkumar23f/earnings-signal-pipeline",
+      tech: [
+        "Python",
+        "FastAPI",
+        "Gemini",
+        "PyMuPDF",
+        "SQLite",
+        "WebSockets",
+        "Pydantic",
+        "httpx",
+      ],
+    },
+    {
+      title: "Daily CatchUp",
+      description:
+        "A MERN-stack news briefing app where users search a live topic, pick a summary length, and get an AI overview with key takeaways and source links. Features JWT auth in HTTP-only cookies, MongoDB user storage, Tavily live news search, Groq structured summaries, and a same-origin Next.js API proxy for local and deployed environments.",
+      link: "https://daily-catchup.onrender.com/",
+      github: "https://github.com/sandeepkumar23f/Daily-CatchUp",
+      tech: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Groq",
+        "Tavily",
+      ],
+    },
+    {
       title: "CompetiX",
       description:
-        "A full-stack MERN application for hosting live quizzes, coding challenges, and typing tests. Implemented email-based OTP authentication, JWT authorization, single-attempt session control, automated timers, real-time leaderboards using Socket.io, and an admin dashboard for event and registration management.",
+        "A full-stack MERN platform for coding, quiz, and typing contests with real-time leaderboards, serving nearly 100 active users at GEC Siwan technical events. Secured with JWT-based RBAC and OTP authentication, and load-tested with k6 at 1,000+ concurrent users while sustaining a <1% failure rate.",
       link: "https://quiz-arena-gecsv.onrender.com/",
-      tech: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "JWT"],
-      featured: true,
+      github: "https://github.com/sandeepkumar23f/Event-Management",
+      tech: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "JWT", "k6"],
+    },
+    {
+      title: "HireReach",
+      description:
+        "A MERN outreach platform with bulk CSV/Excel recruiter imports and personalized cold-email campaigns. Includes a JWT-protected dashboard for campaign status and BullMQ job queues for scheduled Gmail delivery. Deployed for GEC Siwan’s Training & Placement Cell across 4+ outreach campaigns.",
+      link: "https://hire-reach-web.vercel.app/",
+      github: "https://github.com/sandeepkumar23f/hire-reach-webb",
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "BullMQ",
+        "JWT",
+      ],
     },
     {
       title: "ReviewBuddy – AI Code Reviewer",
       description:
-        "An AI-driven full-stack web application that performs automated code reviews by identifying bugs, anti-patterns, performance issues, and best-practice violations. The system also computes time & space complexity and generates optimized production-ready code using LLM integration. Designed with a VS Code-like Monaco editor for a seamless developer experience.",
-      link: "https://review-buddy-frontend.onrender.com/",
+        "An AI-driven full-stack web application that performs automated code reviews by identifying bugs, anti-patterns, performance issues, and best-practice violations. Computes time & space complexity and generates optimized production-ready code using LLM integration, with a VS Code-like Monaco editor experience.",
+      link: "https://review-buddy1.onrender.com/",
+      github: "https://github.com/sandeepkumar23f/review-buddy",
       tech: [
         "Next.js",
         "TypeScript",
         "Tailwind CSS",
         "Node.js",
-        "Express.js",
-        "OpenRouter (LLM API)",
-        "AI Integration",
-        "RESTful APIs",
-        "Full-Stack Architecture",
+        "Express",
+        "OpenAI API",
       ],
-    },
-    {
-      title: "HireReach – Cold Email Automation Platform",
-      description:
-        "A full-stack MERN platform that automates cold outreach for job applications. Users can upload HR contact lists via CSV/Excel, create personalized email campaigns, and send emails directly through their Gmail App Password. Implemented secure JWT authentication, campaign management dashboard, background email worker for automated sending, and a responsive Next.js interface deployed on Vercel with a Node.js backend on Render.",
-      link: "https://hire-reach-web.vercel.app/",
-      tech: [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "Nodemailer",
-        "JWT Authentication",
-        "REST API",
-        "Full-Stack MERN",
-      ],
-      featured: true,
     },
     {
       title: "Expense Tracker",
       description:
         "A MERN-based expense management system featuring secure JWT authentication, CRUD operations, real-time data visualization with Recharts.js, and a responsive mobile-first UI for tracking expenses by category.",
       link: "https://track-your-expense-r8m6.onrender.com/",
+      github: "https://github.com/sandeepkumar23f/Expense-Tracker",
       tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Recharts"],
-    },
-    {
-      title: "Virtual Assistant",
-      description:
-        "A JavaScript-based voice-controlled virtual assistant utilizing Web Speech APIs to process voice commands, answer user queries, and execute basic automation tasks.",
-      link: "https://vaanibysandeep.netlify.app/",
-      tech: ["HTML", "CSS", "JavaScript", "Web Speech API"],
-    },
-    {
-      title: "Weather App",
-      description:
-        "A responsive weather forecasting application that consumes third-party REST APIs to display real-time weather data, temperature, and forecast details with error handling.",
-      link: "https://github.com/sandeepkumar23f/weather-app",
-      tech: ["HTML", "CSS", "JavaScript", "REST API"],
     },
   ];
 
@@ -81,8 +115,8 @@ const Projects = () => {
             My Projects
           </h2>
           <p className="text-lg text-white max-w-3xl mx-auto">
-            Here are some of the projects I have built to showcase my skills in
-            web development.
+            Full-stack and GenAI applications I have built — from multi-agent
+            research systems to production MERN platforms.
           </p>
         </div>
 
@@ -92,7 +126,6 @@ const Projects = () => {
           <p className="text-gray-600 mb-6">Want to see more of my work?</p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            {/* GitHub Button */}
             <a
               href="https://github.com/sandeepkumar23f/"
               target="_blank"

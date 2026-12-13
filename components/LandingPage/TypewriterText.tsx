@@ -9,9 +9,9 @@ function TypewriterText() {
             options={{
               strings: [
                 'Hi, I’m Sandeep Kumar.',
-                'Full Stack Developer – MERN',
-                'CSE Student 🎓',
-                'DSA Proficient',
+                'Software Developer',
+                'Generative AI Engineer',
+                'Full-Stack & GenAI Builder',
               ],
               autoStart: true,
               loop: true,

@@ -11,8 +11,9 @@ export const HoverEffect = ({
   items: {
     title: string;
     description: string;
-    link: string;
+    link?: string;
     github?: string;
+    tech?: string[];
   }[];
   className?: string;
 }) => {
@@ -27,7 +28,7 @@ export const HoverEffect = ({
     >
       {items.map((item, idx) => (
         <div
-          key={item.link}
+          key={item.title}
           className="relative group block p-2 h-full w-full"
           onMouseEnter={() => setHoveredIndex(idx)}
           onMouseLeave={() => setHoveredIndex(null)}
@@ -46,15 +47,29 @@ export const HoverEffect = ({
           <Card>
             <CardTitle>{item.title}</CardTitle>
             <CardDescription>{item.description}</CardDescription>
-            <div className="mt-6 flex gap-4">
-              <a
-                href={item.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-blue-600 text-white px-4 py-2 rounded-md text-sm hover:bg-blue-700 transition-colors"
-              >
-                Live Demo
-              </a>
+            {item.tech && item.tech.length > 0 && (
+              <div className="mt-4 flex flex-wrap gap-2">
+                {item.tech.map((t) => (
+                  <span
+                    key={t}
+                    className="text-xs px-2 py-1 rounded-md border border-slate-700 text-zinc-300"
+                  >
+                    {t}
+                  </span>
+                ))}
+              </div>
+            )}
+            <div className="mt-6 flex flex-wrap gap-4">
+              {item.link && (
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-blue-600 text-white px-4 py-2 rounded-md text-sm hover:bg-blue-700 transition-colors"
+                >
+                  Live Demo
+                </a>
+              )}
               {item.github && (
                 <a
                   href={item.github}
@@ -69,7 +84,6 @@ export const HoverEffect = ({
           </Card>
         </div>
       ))}
-
     </div>
   );
 };
